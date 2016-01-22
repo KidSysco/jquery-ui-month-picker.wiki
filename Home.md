@@ -49,6 +49,3 @@ Please read the <a href='UPGRADE.md'>3.x Upgrade Guide</a>
 $('#TextBox1').MonthPicker({ StartYear: 2020, ShowIcon: false });
 $('input[type=month]').MonthPicker().css('backgroundColor', 'lightyellow');
 </pre>
-
-<h2>Documentation</h2>
-<p></p>
