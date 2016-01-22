@@ -27,7 +27,7 @@ Button: function(options) {
     Create or assign an existing element as a button that opens the month picker menu. Set to false to hide the button and show the menu upon focus of the text box.
 </p>
 
-<p>
+<p><br>
 If you just want to use a different <a href='http://api.jqueryui.com/theming/icons/'>icon class name</a> for the default icon see the <a href='#'>ButtonIcon option</a>.
 </p>
 
