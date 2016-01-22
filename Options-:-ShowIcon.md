@@ -4,7 +4,7 @@
     Default: true<br />
     Shows an icon that opens the month picker. Without an icon, the month picker menu will show upon focus of the text box.
 </p>
-<p>
+<p><br>
     Set the option upon init.
     <pre>$('.selector').MonthPicker({ ShowIcon: true });</pre>
 
