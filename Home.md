@@ -44,7 +44,7 @@ Please read the <a href='UPGRADE.md'>3.x Upgrade Guide</a>
 </pre>
 
 <h2>Source Code Example</h2>
-<p>This plugin can only be called on the text or the HTML 5 Month Input Types as follows.</p>
+<p>This plugin can only be called on a div, span, text input, or the HTML 5 Month Input Types as follows.</p>
 <pre>
 $('#TextBox1').MonthPicker({ StartYear: 2020, ShowIcon: false });
 $('input[type=month]').MonthPicker().css('backgroundColor', 'lightyellow');
