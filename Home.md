@@ -8,8 +8,8 @@ required. Clicking on the year, allows the user to jump ahead or back 12 years a
 page, except on the month picker menu itself, will cause the month picker to hide. The Month Picker has lots of options
 for date validation, setting the start year, using an icon button, input masking, internationalization and localization and more.</p>
 
--See a demo on jsFiddle at...
-[http://jsfiddle.net/kidsysco/JeZap/](http://jsfiddle.net/kidsysco/JeZap/)
+See a demo on jsFiddle at...<br>
+<a href="http://jsfiddle.net/kidsysco/JeZap/" target="_new">http://jsfiddle.net/kidsysco/JeZap/</a>
 
 <h2>Upgrading from version 2.x.x?</h2>
 <p>
@@ -49,3 +49,6 @@ Please read the <a href='UPGRADE.md'>3.x Upgrade Guide</a>
 $('#TextBox1').MonthPicker({ StartYear: 2020, ShowIcon: false });
 $('input[type=month]').MonthPicker().css('backgroundColor', 'lightyellow');
 </pre>
+
+<h2>Documentation</h2>
+<p></p>
