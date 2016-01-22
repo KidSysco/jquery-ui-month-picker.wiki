@@ -1,4 +1,4 @@
-<h1>The jQuery UI Month Picker Version 3.0-beta1</h1>
+<h1>The jQuery UI Month Picker</h1>
 
 [![Build Status](https://travis-ci.org/KidSysco/jquery-ui-month-picker.svg?branch=master)](https://travis-ci.org/KidSysco/jquery-ui-month-picker)
 [![Built with Grunt](https://cdn.gruntjs.com/builtwith.png)](http://gruntjs.com/)
