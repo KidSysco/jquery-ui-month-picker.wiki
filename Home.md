@@ -9,7 +9,7 @@ page, except on the month picker menu itself, will cause the month picker to hid
 for date validation, setting the start year, using an icon button, input masking, internationalization and localization and more.</p>
 
 -See a demo on jsFiddle at...
--http://jsfiddle.net/kidsysco/JeZap/
+[http://jsfiddle.net/kidsysco/JeZap/](http://jsfiddle.net/kidsysco/JeZap/)
 
 <h2>Upgrading from version 2.x.x?</h2>
 <p>
