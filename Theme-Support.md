@@ -1,4 +1,4 @@
-<p>The MonthPicker plugin uses the jQuery UI CSS Framework to style its look and feel, including the colors of buttons and background textures. We recommend using the <a href='http://jqueryui.com/themeroller/'>ThemeRoller</a> tool to create and download custom themes that are easy to build and maintain.</p>
+<p>The MonthPicker plugin uses the jQuery UI CSS Framework to style its look and feel, including the colors of buttons and background textures. We recommend using the <a href='http://jqueryui.com/themeroller/' target='_blank'>ThemeRoller</a> tool to create and download custom themes that are easy to build and maintain.</p>
 
 <h3>Widget Specific Classes</h3>
 <p>If a deeper level of customization is needed, there are widget-specific classes referenced within the MonthPicker.css stylesheet that can be modified. These classes are highlighted below.</p>
