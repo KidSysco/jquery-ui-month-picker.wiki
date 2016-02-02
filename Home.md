@@ -19,8 +19,8 @@ Please read the <a href='UPGRADE.md'>3.x Upgrade Guide</a>
 <h2>Prerequisites</h2>
 <p>This plugin has been tested using the following configuration.</p>
 <ul>
-    <li>jQuery 1.9+</li>
-    <li>jQuery UI 1.9+
+    <li>jQuery 1.11.3</li>
+    <li>jQuery UI 1.11.4
         <ul>
             <li>jQuery UI Widget Factory required</li>
             <li>.button() plugin required</li>
