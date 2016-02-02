@@ -3,5 +3,5 @@
 * [API-Methods](API-Methods)
 * Options
   - [Button](Button-option)
-  - [MinMonth](MaxMonth-Option)
+  - [MinMonth](MinMonth-Option)
   - [MaxMonth](MaxMonth-option)
