@@ -3,5 +3,5 @@
 * [API-Methods](API-Methods)
 * Options
   - [Button](Button-option)
-  - [MinMonth](https://github.com/KidSysco/jquery-ui-month-picker/wiki/Options-:-MinMonth)
+  - [MinMonth](MaxMonth-Option)
   - [MaxMonth](MaxMonth-option)
