@@ -1,4 +1,3 @@
-<h2>API Methods</h2>
 <p> <b>$('.selector').MonthPicker('Clear')</b>
 <br />Clears the state of all input and validation warnings.</p>
 
