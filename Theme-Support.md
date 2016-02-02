@@ -28,7 +28,7 @@
     line-height: 0.8;
 }
 
-input[type='text'] {
+.month-year-input {
   width: 60px;
   margin-right: 2px;
 }
