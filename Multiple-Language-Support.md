@@ -1,5 +1,5 @@
 <p>
-This is an article on how to use the Internationalization, Localization with i18n and RTL support. All buttons, labels and other text can be changed out using different combinations of these features.<br/>
+Internationalization, Localization with i18n and RTL support is included. All buttons, labels and other text can be changed out using different combinations of these features as needed.<br/>
 <pre>
 $('.selector').MonthPicker({
       i18n: {
