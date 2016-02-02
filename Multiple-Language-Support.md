@@ -15,7 +15,7 @@ $('.selector').MonthPicker({
       IsRTL: true
 });
 </pre>
-Here is an example that translates the menu to hebrew:
+Here is an example that translates the menu to Hebrew:
 <pre>
 $(".selector").MonthPicker({
     // Use the IsRTL option if you are translating the menu to a 
