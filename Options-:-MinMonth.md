@@ -1,5 +1,4 @@
 <p>
-    <h3>MinMonth</h3>
     Type: Date or Number or String<br />
     Default: null<br />
     Since: 2.6<br />
