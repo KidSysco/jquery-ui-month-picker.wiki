@@ -10,7 +10,7 @@
 <br />Customize the look of validation message.</p>
 
 <h3>Additional Decoration Classes</h3>
-<p>Here are some additional classes that you can experiment with which are also in use on the [Demo Site](https://kidsysco.github.io/jquery-ui-month-picker/). Tese classes are not widget specific and are not included by default. However, these classes still show how standard CSS can be used to help the Month Picker fit into your design.
+<p>Here are some additional classes that you can experiment with which are also in use on the <a href="https://kidsysco.github.io/jquery-ui-month-picker/" target="blank">Demo Site</a>. Tese classes are not widget specific and are not included by default. However, these classes still show how standard CSS can be used to help the Month Picker fit into your design.
 <pre>
 .icon {
     vertical-align: bottom;
