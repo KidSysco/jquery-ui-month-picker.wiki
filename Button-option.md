@@ -1,5 +1,4 @@
 <p>
-    <h3>Button</h3>
     Types:
     <ul>
     	<li>Function that returns jQuery</li>
