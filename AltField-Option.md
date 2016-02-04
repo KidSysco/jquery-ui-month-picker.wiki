@@ -2,7 +2,7 @@
     Type: Selector or jQuery or Element<br />
     Default: null.<br />
     Since: 2.8<br />
-    An input element that is to be updated with the selected month from the month picker. Use the <a href='#altformat'>AltFormat</a> option to change the format of the date within this field. Leave as blank for no alternate field.
+    An input element that is to be updated with the selected month from the month picker. Use the <a href='https://github.com/KidSysco/jquery-ui-month-picker/wiki/AltFormat-Option'>AltFormat</a> option to change the format of the date within this field. Leave as blank for no alternate field.
 </p>
 <p>
     Set the option upon init.
