@@ -1,15 +1,6 @@
 <h1>The jQuery UI Month Picker Docs</h1>
 
 <p>Welcome to the The jQuery UI Month Picker Wiki Documenation. There are numerous links on the right leading to implementation articles, options, events and API call docs.</p>
-<p>
- <b>jQuery UI Month Picker Home Page</b><br>
- <a href="https://kidsysco.github.io/jquery-ui-month-picker/" target="_new">https://kidsysco.github.io/jquery-ui-month-picker/</a>
-</p>
-
-<p>
- <b>jsFiddle with this Plugin</b><br>
- <a href="http://jsfiddle.net/kidsysco/JeZap/" target="_new">http://jsfiddle.net/kidsysco/JeZap/</a>
-</p>
 
 <h2>Upgrading from version 2.x.x?</h2>
 <p>
