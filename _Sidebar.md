@@ -7,5 +7,6 @@
 * Options
   - [Button](Button-Option)
   - [ButtonIcon](ButtonIcon-Option)
+  - [Disabled](Disabled-Option)
   - [MaxMonth](MaxMonth-Option)
   - [MinMonth](MinMonth-Option)
