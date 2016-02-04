@@ -1,5 +1,3 @@
-<h1>The jQuery UI Month Picker Docs</h1>
-
 <p>Welcome to the The jQuery UI Month Picker Wiki Documenation. There are numerous links on the right leading to implementation articles, options, events and API call docs.</p>
 
 <h2>Upgrading from version 2.x.x?</h2>
