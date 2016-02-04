@@ -2,7 +2,7 @@
     Type: Number or String<br />
     Default: 'fadeToggle'<br />
     Supported values: ['normal', 'fast', 'slow'] or number of milliseconds<br />
-    Since: 2.4</br>
+    Since: 2.4<br />
     Sets the speed of the animation used to open and close the menu.
 </p>
 <p>F
