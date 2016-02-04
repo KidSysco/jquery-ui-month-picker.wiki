@@ -7,7 +7,7 @@
     by passing in none.
     <p>
     If you want to have different animations for opening and closing the menu
-    see the <a href='https://github.com/KidSysco/jquery-ui-month-picker/wiki/ShowAnim-Option'>ShowAnim</a> and <a href='https://github.com/KidSysco/jquery-ui-month-picker/wiki/HideAnim-Option'>HideAnim</a> options.
+    see the [[ShowAnim|ShowAnim-Option]]</a> and [[HideAnim|HideAnim-Option]] options.
     </p>
 </p>
 <p>
