@@ -5,8 +5,7 @@
     Since: 2.4<br />
     Sets the speed of the animation used to open and close the menu.
 </p>
-<p>F
-	You choose from three predefined speeds:
+<p>Choose from three predefined speeds:
 	<ul>
 	<li>normal (the default) 400ms</li>
 	<li>fast 200ms</li>
