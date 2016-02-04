@@ -3,6 +3,7 @@
 * [Events](Events)
 * [HTML 5 Month Input Support](HTML-5-Month-Input-Support)
 * [Inline Menu](Inline-Menu)
+* [Month Picker Development Kit](Month-Picker-Development-Kit)
 * [Multiple Language Support](Multiple-Language-Support)
 * [Plugin Version](Plugin-Version)
 * [Theme Support](Theme-Support)
