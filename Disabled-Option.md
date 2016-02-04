@@ -1,5 +1,4 @@
 <p>
-    <h3>Disabled</h3>
     Type: Boolean<br />
     Default: false<br />
     Disables and enables the MonthPicker.
