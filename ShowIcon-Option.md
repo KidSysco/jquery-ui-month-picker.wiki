@@ -1,5 +1,4 @@
 <p>
-    <h3>ShowIcon</h3>
     Type: Boolean<br />
     Default: true<br />
     Shows an icon that opens the month picker. Without an icon, the month picker menu will show upon focus of the text box.
