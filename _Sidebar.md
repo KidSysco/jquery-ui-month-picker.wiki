@@ -6,5 +6,6 @@
 * [Theme Support](Theme-Support)
 * Options
   - [Button](Button-Option)
+  - [ButtonIcon](ButtonIcon-Option)
   - [MaxMonth](MaxMonth-Option)
   - [MinMonth](MinMonth-Option)
