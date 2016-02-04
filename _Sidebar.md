@@ -12,3 +12,4 @@
   - [MinMonth](MinMonth-Option)
   - [SelectedMonth](SelectedMonth-Option)
   - [ShowIcon](ShowIcon-Option)
+  - [ShowOn](ShowOn-Option)
