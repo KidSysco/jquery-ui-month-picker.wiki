@@ -4,6 +4,7 @@
 * [HTML 5 Month Input Support](HTML-5-Month-Input-Support)
 * [Inline Menu](Inline-Menu)
 * [Multiple Language Support](Multiple-Language-Support)
+* [Plugin Version](Plugin-Version)
 * [Theme Support](Theme-Support)
 * Options
   - [AltField](AltField-Option)
