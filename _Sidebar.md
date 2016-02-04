@@ -14,7 +14,7 @@
   - [Button](Button-Option)
   - [ButtonIcon](ButtonIcon-Option)
   - [Disabled](Disabled-Option)
-  - [Durection](Durection-Option)
+  - [Duration](Duration-Option)
   - [HideAnim](HideAnim-Option)
   - [IsRTL](IsRTL-Option)
   - [MaxMonth](MaxMonth-Option)
