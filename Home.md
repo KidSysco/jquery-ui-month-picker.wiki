@@ -8,8 +8,15 @@ required. Clicking on the year, allows the user to jump ahead or back 12 years a
 page, except on the month picker menu itself, will cause the month picker to hide. The Month Picker has lots of options
 for date validation, setting the start year, using an icon button, input masking, internationalization and localization and more.</p>
 
-See a demo on jsFiddle at...<br>
-<a href="http://jsfiddle.net/kidsysco/JeZap/" target="_new">http://jsfiddle.net/kidsysco/JeZap/</a>
+<p>
+ jQuery UI Mont Picker Home Page<br>
+ <a href="https://kidsysco.github.io/jquery-ui-month-picker/" target="_new">http://jsfiddle.net/kidsysco/JeZap/</a>
+</p>
+
+<p>
+ jsFiddle with this Plugin<br>
+ <a href="http://jsfiddle.net/kidsysco/JeZap/" target="_new">http://jsfiddle.net/kidsysco/JeZap/</a>
+</p>
 
 <h2>Upgrading from version 2.x.x?</h2>
 <p>
