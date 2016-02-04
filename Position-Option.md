@@ -1,10 +1,14 @@
 <p>
     Type: Object<br />
 	Since: 2.3<br />
-    Default: <pre>{ my: 'left top+1', at: 'left bottom', collision: 'flip', of: $('.selector') }</pre><br />
+    Default: <pre>{ my: 'left top+1', at: 'left bottom', collision: 'flip', of: $('.selector') }</pre>
+</p>
+<p>
     If the <a href='http://api.jqueryui.com/position/'>jQuery UI .position() plugin</a> is loaded
-    the menu will be moved to an alternative position when it overflows the window in some direction. <br />
-    For more information see the <a href='http://api.jqueryui.com/position/#position-options'>collision option</a>.
+    the menu will be moved to an alternative position when it overflows the window in some direction. 
+</p>
+<p>
+   For more information see the <a href='http://api.jqueryui.com/position/#position-options'>collision option</a>.
 </p>    
 <p>
     In addition you can specify where you would like the menu to positiond using the <a href='http://api.jqueryui.com/position/#position-options'>jQuery IU .position() plugin options</a>.
