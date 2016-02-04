@@ -5,11 +5,14 @@
 Please read the <a href='UPGRADE.md'>3.x Upgrade Guide</a>
 </p>
 
-<h2>Prerequisites</h2>
-<p>This plugin has been tested using the following configuration.</p>
+<h2>Supported Versions</h2>
+<p>
+This plugin supports the following configuration with all modern browsers and even those ancient IE 8 - 10 browsers.
+</p>
+
 <ul>
-    <li>jQuery 1.11.3</li>
-    <li>jQuery UI 1.11.4
+    <li>jQuery 1.9.1+</li>
+    <li>jQuery UI 1.9.2+
         <ul>
             <li>jQuery UI Widget Factory required</li>
             <li>.button() plugin required</li>
