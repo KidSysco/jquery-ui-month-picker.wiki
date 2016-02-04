@@ -10,3 +10,4 @@
   - [Disabled](Disabled-Option)
   - [MaxMonth](MaxMonth-Option)
   - [MinMonth](MinMonth-Option)
+  - [ShowIcon](ShowIcon-Option)
