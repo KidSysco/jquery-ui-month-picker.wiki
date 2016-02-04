@@ -8,6 +8,7 @@
   - [Button](Button-Option)
   - [ButtonIcon](ButtonIcon-Option)
   - [Disabled](Disabled-Option)
+  - [IsRTL](IsRTL-Option)
   - [MaxMonth](MaxMonth-Option)
   - [MinMonth](MinMonth-Option)
   - [SelectedMonth](SelectedMonth-Option)
