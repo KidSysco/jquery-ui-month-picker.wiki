@@ -9,12 +9,12 @@ page, except on the month picker menu itself, will cause the month picker to hid
 for date validation, setting the start year, using an icon button, input masking, internationalization and localization and more.</p>
 
 <p>
- jQuery UI Mont Picker Home Page<br>
- <a href="https://kidsysco.github.io/jquery-ui-month-picker/" target="_new">http://jsfiddle.net/kidsysco/JeZap/</a>
+ <b>jQuery UI Month Picker Home Page</b><br>
+ <a href="https://kidsysco.github.io/jquery-ui-month-picker/" target="_new">https://kidsysco.github.io/jquery-ui-month-picker/</a>
 </p>
 
 <p>
- jsFiddle with this Plugin<br>
+ <b>jsFiddle with this Plugin</b><br>
  <a href="http://jsfiddle.net/kidsysco/JeZap/" target="_new">http://jsfiddle.net/kidsysco/JeZap/</a>
 </p>
 
