@@ -17,7 +17,7 @@ This plugin supports the following configuration with all modern browsers and ev
             <li>jQuery UI Widget Factory required</li>
             <li>.button() plugin required</li>
             <li>.datepicker() plugin required</li>
-            <li>.position() plugin optional (highly recommended see <a href='#position'>Position option</a>)</li>
+            <li>.position() plugin optional (highly recommended see [[Position option|Position-Option]])</li>
         </ul>
     </li>
     <li>(optional) <a target="_new" href="http://digitalbush.com/projects/masked-input-plugin/">Digital Bush Masked Input jQuery Plugin</a></li>
