@@ -2,7 +2,7 @@
 
 <h2>Upgrading from version 2.x.x?</h2>
 <p>
-Please read the <a href='UPGRADE.md'>3.x Upgrade Guide</a>
+Please read the [[3.x Upgrade Guide|3.x-Upgrade-Guide]]</a>
 </p>
 
 <h2>Supported Versions</h2>
