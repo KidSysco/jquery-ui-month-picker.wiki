@@ -5,7 +5,7 @@
 <br />Disables all previously assigned event callbacks listed in the Events tab.</p>
 
 <p> <b>$('.selector').MonthPicker('Close')</b>
-<br />Closes the month picker if it's already open. You can prevent the menu from closing using the <a href='#'>OnBeforeMenuClose event</a> and calling <a href='http://api.jquery.com/event.preventdefault/'>event.preventDefault()</a>. (Added in version 2.5).
+<br />Closes the month picker if it's already open. You can prevent the menu from closing using the [[OnBeforeMenuClose event|Events]] and calling <a href='http://api.jquery.com/event.preventdefault/'>event.preventDefault()</a>. (Added in version 2.5).
 
 <p> <b>$('.selector').Destroy()</b>
 <br />Destroys the month picker widget.</p>
