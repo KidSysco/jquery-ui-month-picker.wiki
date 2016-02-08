@@ -106,7 +106,7 @@ $('.selector').MonthPicker('option', 'OnAfterNextYear', function(){ ... } );
     Type: function<br />
     Default: null<br />
     Since: 2.5<br />
-    This event is triggered after the <a href='#disabled'>Disabled</a> options was changed.
+    This event is triggered after the [[Disabled|Disabled-Option]] options was changed.
 <p>
     Supply a callback function to handle the event as an init option.
     <pre>
