@@ -32,7 +32,7 @@ This plugin supports the following configuration with all modern browsers and ev
 &lt;script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js" type="text/javascript">&lt;/script>
 &lt;script src="http://code.jquery.com/ui/1.10.2/jquery-ui.js" type="text/javascript">&lt;/script>
 &lt;script src="https://raw.github.com/digitalBush/jquery.maskedinput/1.3.1/dist/jquery.maskedinput.min.js" type="text/javascript">&lt;/script>
-&lt;script src="MonthPicker.min.js" type="text/javascript">&lt;/script>
+&lt;script src="demo/MonthPicker.min.js" type="text/javascript">&lt;/script>
 </pre>
 
 <h2>Source Code Example</h2>
