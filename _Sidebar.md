@@ -1,4 +1,5 @@
 * [Home](Home)
+* [3.x Upgrade Guide](3.x-Upgrade-Guide)
 * [API Methods](API-Methods)
 * [Events](Events)
 * [HTML 5 Month Input Support](HTML-5-Month-Input-Support)
