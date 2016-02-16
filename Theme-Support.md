@@ -2,9 +2,9 @@
 
 <h3>Version 3.x</h3>
 <p>
-Version 3.x uses em instead of px units.
+Version 3.x uses `em` instead of `px` units.
 This means that the menu determines it's size according to the
-body element's font-size, instead of having a fixed width of 200px.
+body element's `font-size`, instead of having a fixed width of `200px`.
 
 If you need to resize the menu, add this rule to your CSS:
 <pre>
