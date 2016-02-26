@@ -5,3 +5,5 @@
 <p><b>grunt</b><br /> This command will re-compile minified versions of the .js and .css codes before running both through the QUnit tests tests in a headless <a href="http://phantomjs.org/">PhantomJS</a> instance.</p>
 
 <p><b>grunt test</b><br /> This command will simply re-run all QUnit tests in a headless <a href="http://phantomjs.org/">PhantomJS</a> instance.</p>
+
+<p><b>grunt gh-pages</b><br /> This command will merge code from the Demo folder in the Main branch to the gh-pages branch for publishing to GitHub Pages. The Demo folder contains a copy of the gh-pages branch so that all examples are included when the main branch is cloned.</p>
