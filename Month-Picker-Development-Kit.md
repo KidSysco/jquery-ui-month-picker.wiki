@@ -14,4 +14,9 @@ This command will simply re-run all QUnit tests in a headless <a href="http://ph
 
     grunt gh-pages
 
-This command will merge code from the Demo folder in the Main branch to the gh-pages branch for publishing to GitHub Pages. The Demo folder contains a copy of the gh-pages branch so that all examples are included when the main branch is cloned.
+This command will:
+
+1. Add (or overwrite) all files in the `demo` folder in the `master` branch to the `gh-pages` branch.
+2. Push the `gh-pages` branch to the `origin` remote (which is usually your fork on GitHub). 
+
+The `demo` folder contains a copy of the `gh-pages` branch so that all examples are included when the master branch is cloned, or when a user downloads a zip/tar of the master branch.
