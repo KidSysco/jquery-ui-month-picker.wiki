@@ -24,15 +24,21 @@ This plugin supports the following configuration with all modern browsers and ev
 </ul>
 
 <h2>Installation</h2>
+We generally recommend that you use [bower](http://bower.io) to install the plugin:
+
+    $ bower install jquery-ui-month-picker --save
+
+You can also [download a zip](https://github.com/KidSysco/jquery-ui-month-picker/archive/master.zip) of the repository.
+
 <p>Attach all required CSS and JS files to the web page as follows...</p>
 <pre>
-&lt;link href="http://code.jquery.com/ui/1.10.2/themes/smoothness/jquery-ui.css" media="all" rel="stylesheet" type="text/css" />
-&lt;link href="css/MonthPicker.min.css" media="all" rel="stylesheet" type="text/css" />
+&lt;link href="http://code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.min.css" rel="stylesheet" type="text/css" />
+&lt;link href="bower_components/jquery-ui-month-picker/demo/MonthPicker.min.css" rel="stylesheet" type="text/css" />
 
-&lt;script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js" type="text/javascript">&lt;/script>
-&lt;script src="http://code.jquery.com/ui/1.10.2/jquery-ui.js" type="text/javascript">&lt;/script>
-&lt;script src="https://raw.github.com/digitalBush/jquery.maskedinput/1.3.1/dist/jquery.maskedinput.min.js" type="text/javascript">&lt;/script>
-&lt;script src="demo/MonthPicker.min.js" type="text/javascript">&lt;/script>
+&lt;script src="http://code.jquery.com/jquery-1.12.1.min.js">&lt;/script>
+&lt;script src="http://code.jquery.com/ui/1.11.4/jquery-ui.min.js">&lt;/script>
+&lt;script src="bower_components/jquery.maskedinput/dist/jquery.maskedinput.min.js">&lt;/script>
+&lt;script src="bower_components/jquery-ui-month-picker/demo/MonthPicker.min.js">&lt;/script>
 </pre>
 
 <h2>Source Code Example</h2>
