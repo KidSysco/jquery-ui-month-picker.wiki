@@ -215,7 +215,7 @@ $('.selector').MonthPicker('option', 'OnAfterPreviousYears', function(){ ... } )
 </p>
 <p>
     Supply a callback function to handle the event as an init option.
-    <pre>$('.selector').MonthPicker({ OnAfterChooseMonth: function(){ ... } });</pre>
+    <pre>$('.selector').MonthPicker({ OnAfterChooseMonth: function( selectedDate ){ ... } });</pre>
 
     Get or set the callback function, after init.
 <pre>
