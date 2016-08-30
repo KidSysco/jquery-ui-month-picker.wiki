@@ -1,3 +1,4 @@
+
 <p>
     Types:
     <ul>
@@ -6,7 +7,11 @@
     	<li>jQuery selector</li>
     	<li>DOM element.</li>
 	</ul>
-    Since: 2.5<br />
+<pre>WARNING: 
+Make sure to escape/HTML encode any user (or database) input you pass to this option.  
+
+Most JavaScript template engines will HTML encode data passed to the template by default.</pre>
+Since: 2.5 <br>
     Default:
     <pre>
 // Creates the default button.
