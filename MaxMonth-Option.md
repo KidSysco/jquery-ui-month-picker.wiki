@@ -2,7 +2,7 @@
     Type: Date or Number or String<br />
     Default: null<br />
     Since: 2.6<br />
-    The maximum selectable month. When set to null, there is no minimum.
+    The maximum selectable month. When set to null, there is no max.
 </p>
 
 <p>
