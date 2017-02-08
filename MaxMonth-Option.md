@@ -16,7 +16,7 @@
 
 
 <p>
-    Disables past months upon init.
+    Disables months beyond the max upon init.
     <pre>$('.selector').MonthPicker({ MaxMonth: 0 });</pre>
 
     Get or set the option, after init.
