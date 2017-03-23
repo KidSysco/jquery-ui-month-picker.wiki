@@ -9,9 +9,9 @@ This project uses [Node.js](https://nodejs.org/en/), [NPM](https://www.npmjs.com
 2. Download and install the LTS version of [Node.js](https://nodejs.org/) and run the following commands from the project directory:
 
 3. Install dependencies required for development including Bower dependencies:
-
-    npm install
-
+```sh
+npm install
+```
 ### Running the unit tests
 
 You can run the tests in any [supported browser](https://github.com/KidSysco/jquery-ui-month-picker/wiki#supported-versions) or from the terminal/command prompt.
