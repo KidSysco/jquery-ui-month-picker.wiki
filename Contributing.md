@@ -1,4 +1,4 @@
-Thanks you for contributing the the jQuery UI Month Picker project and helping us make the plugin better for everyone!
+Thank you for contributing to the jQuery UI Month Picker project and helping us make the plugin better for everyone!
 
 This project uses [Node.js](https://nodejs.org/en/), [NPM](https://www.npmjs.com/), [Grunt](http://gruntjs.com/) and [Bower](http://bower.io/) to facilitate development and testing in the jQuery UI Month Picker project.
 
