@@ -8,7 +8,7 @@ This project uses [Node.js](https://nodejs.org/en/), [NPM](https://www.npmjs.com
 
 2. Download and install the LTS version of [Node.js](https://nodejs.org/) and run the following commands from the project directory:
 
-Install dependencies required for development including Bower dependencies:
+3. Install dependencies required for development including Bower dependencies:
 
     npm install
 
