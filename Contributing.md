@@ -30,7 +30,7 @@ cd to the project directory and run:
 grunt test
 ```
 
-### Writing test:
+### Writing test
 
 Add test code to the [/test/test.js](https://github.com/KidSysco/jquery-ui-month-picker/blob/master/test/test.js) file and the and necessary HTML markup to [/test/test.html](https://github.com/KidSysco/jquery-ui-month-picker/blob/master/test/test.html).
 
