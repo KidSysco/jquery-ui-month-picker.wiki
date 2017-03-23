@@ -4,7 +4,7 @@ This project uses [Node.js](https://nodejs.org/en/), [NPM](https://www.npmjs.com
 
 ### Development environment setup
 
-1. Click the Fork button on the top right corner to create a your own copy of the repo which you can push (write) to.
+1. Click the Fork button on the top right corner of the GitHub repo page to create a your own copy of the repo which you can push (write) to.
 
 2. Download and install the LTS version of [Node.js](https://nodejs.org/) and run the following commands from the project directory:
 
