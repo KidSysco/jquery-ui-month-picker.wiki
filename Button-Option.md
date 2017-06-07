@@ -18,7 +18,7 @@ Default:
 // Creates the default button.
 Button: function(options) {
     // this refers to the associated input field.
-    return $('&lt;span id="MonthPicker_Button_' + this.id + '" class="month-picker-open-button">' + options.i18n.buttonText + '&lt;/span>')
+    return $('<span id="MonthPicker_Button_' + this.id + '" class="month-picker-open-button">' + options.i18n.buttonText + '</span>')
         .button({
             text: false,
             icons: {
